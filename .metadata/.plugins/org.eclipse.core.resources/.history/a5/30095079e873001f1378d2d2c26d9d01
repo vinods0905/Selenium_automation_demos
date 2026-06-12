@@ -1,0 +1,95 @@
+package com.Assignments;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+public class chumma {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.setProperty("webdriver.chrome.driver", "/path/to/chromedriver");
+
+        // Create a new instance of the ChromeDriver
+        WebDriver driver = new ChromeDriver();
+
+        // Navigate to the registration page
+        driver.get("https://register.rediff.com/register/register.php?FormName=user_details");
+
+        // Initialize WebDriverWait
+        WebDriverWait wait = new WebDriverWait(driver, 10);
+
+        // Fill in the full name
+        WebElement fullName = wait.until(ExpectedConditions.visibilityOfElementLocated(By.name("name")));
+        fullName.sendKeys("John Doe"); // Replace with desired name
+
+        // Fill in the Rediffmail ID
+        WebElement rediffId = driver.findElement(By.name("login"));
+        rediffId.sendKeys("john.doe123"); // Replace with desired ID
+
+        // Fill in the password
+        WebElement password = driver.findElement(By.name("password"));
+        password.sendKeys("Password123"); // Replace with desired password
+
+        // Retype the password
+        WebElement retypePassword = driver.findElement(By.name("retype_password"));
+        retypePassword.sendKeys("Password123"); // Replace with desired password
+
+        // Fill in the alternate email address
+        WebElement alternateEmail = driver.findElement(By.name("alternate_email"));
+        alternateEmail.sendKeys("alternate@example.com"); // Replace with desired email
+
+        // Select a security question
+        WebElement securityQuestion = driver.findElement(By.name("security_question"));
+        securityQuestion.sendKeys("What is your favourite food?"); // Replace with desired question
+
+        // Enter the answer to the security question
+        WebElement answer = driver.findElement(By.name("security_answer"));
+        answer.sendKeys("Pizza"); // Replace with desired answer
+
+        // Fill in the mobile number
+        WebElement mobileNumber = driver.findElement(By.name("mobile"));
+        mobileNumber.sendKeys("9876543210"); // Replace with desired mobile number
+
+        // Select the date of birth
+        WebElement dobDay = driver.findElement(By.name("day"));
+        dobDay.sendKeys("01"); // Replace with desired day
+
+        WebElement dobMonth = driver.findElement(By.name("month"));
+        dobMonth.sendKeys("JAN"); // Replace with desired month
+
+        WebElement dobYear = driver.findElement(By.name("year"));
+        dobYear.sendKeys("1990"); // Replace with desired year
+
+        // Select gender
+        WebElement genderMale = driver.findElement(By.xpath("//input[@value='Male']"));
+        genderMale.click(); // Click on Male or Female as needed
+
+        // Fill in the country
+        WebElement country = driver.findElement(By.name("country"));
+        country.sendKeys("India"); // Replace with desired country
+
+        // Fill in the city
+        WebElement city = driver.findElement(By.name("city"));
+        city.sendKeys("Mumbai"); // Replace with desired city
+
+        // Click on "Check Availability" button
+        WebElement checkAvailabilityButton = driver.findElement(By.name("availability"));
+        checkAvailabilityButton.click();
+
+        // Wait for the message to be displayed and retrieve it
+        WebElement messageElement = wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("availability_message"))); // Adjust the locator as needed
+        String message = messageElement.getText();
+
+        // Display the message
+        System.out.println("Message: " + message);
+
+        // Close the browser
+        driver.quit();
+
+	}
+
+}

@@ -1,0 +1,17 @@
+eclipse.preferences.version=1
+java_doc_default=87,166,74
+java_doc_keyword=240,128,128
+java_doc_link=167,167,209
+java_doc_tag=167,167,209
+js_default=192,192,192
+js_keyword=86,156,214
+js_keyword_return=86,156,214
+js_ml_comment=87,166,74
+js_operator=192,192,192
+js_regexp=214,157,133
+js_reserved=86,156,214
+js_sl_comment=87,166,74
+js_ssi=192,192,192
+js_string=214,157,133
+js_task_tag=167,167,209
+overriddenByCSS=,js_default,java_doc_default,java_doc_link,js_keyword_return,js_operator,js_string,js_regexp,js_reserved,js_ml_comment,js_ssi,java_doc_tag,js_sl_comment,js_task_tag,js_keyword,java_doc_keyword,

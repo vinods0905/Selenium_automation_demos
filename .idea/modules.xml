@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/MyCucumberProject/MyCucumberProject.iml" filepath="$PROJECT_DIR$/MyCucumberProject/MyCucumberProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RestWithAssured/RestWithAssured.iml" filepath="$PROJECT_DIR$/RestWithAssured/RestWithAssured.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SeleniumAutomationProject/SeleniumAutomationProject.iml" filepath="$PROJECT_DIR$/SeleniumAutomationProject/SeleniumAutomationProject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AppiumDemos/src/main/main.iml" filepath="$PROJECT_DIR$/AppiumDemos/src/main/main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StarAgileProject/src/main/main2.iml" filepath="$PROJECT_DIR$/StarAgileProject/src/main/main2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MyMavenProject/src/main/main3.iml" filepath="$PROJECT_DIR$/MyMavenProject/src/main/main3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MyMavenProject/src/test/test.iml" filepath="$PROJECT_DIR$/MyMavenProject/src/test/test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StarAgileProject/src/test/test2.iml" filepath="$PROJECT_DIR$/StarAgileProject/src/test/test2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AppiumDemos/src/test/test3.iml" filepath="$PROJECT_DIR$/AppiumDemos/src/test/test3.iml" />
+    </modules>
+  </component>
+</project>

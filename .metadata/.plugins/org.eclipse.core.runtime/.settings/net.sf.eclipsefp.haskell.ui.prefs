@@ -1,0 +1,17 @@
+charColor=214,157,133
+commentColor=87,166,74
+conColor=83,220,205
+cppColor=192,192,192
+docColor=87,166,74
+eclipse.preferences.version=1
+functionColor=192,192,192
+keywordColor=86,156,214
+literateCommentColor=87,166,74
+overriddenByCSS=,conColor,thColor,sourceHoverBackgroundColor,symbolColor,keywordColor,literateCommentColor,varSymColor,varColor,functionColor,cppColor,docColor,charColor,commentColor,pragmaColor,stringColor,
+pragmaColor=87,166,74
+sourceHoverBackgroundColor=161,152,121
+stringColor=214,157,133
+symbolColor=196,196,183
+thColor=192,192,192
+varColor=192,192,192
+varSymColor=192,192,192

@@ -1,0 +1,20 @@
+package com.TestNGAssignments;
+
+import org.openqa.selenium.WebDriver;
+
+public class OrangheHrmLogin {
+	WebDriver driver;
+
+	public OrangheHrmLogin(WebDriver driver) {
+
+		this.driver = driver;
+	}
+
+	public void adminLogin() {
+	}
+
+	public void openSite() {
+		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+	}
+
+}

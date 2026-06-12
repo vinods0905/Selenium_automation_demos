@@ -1,0 +1,12 @@
+colorAliasPreferences=192,192,192
+colorAnchorPreferences=192,192,192
+colorCommentPreference=87,166,74
+colorConstantPreferences=192,192,192
+colorDefaultPreference=192,192,192
+colorDocumentPreference=192,192,192
+colorFlowCharacterPreferences=192,192,192
+colorKeyPreference=192,192,192
+colorScalarPreference=214,157,133
+colorTagPropertyPreferences=192,192,192
+eclipse.preferences.version=1
+overriddenByCSS=,colorDocumentPreference,colorDefaultPreference,colorTagPropertyPreferences,colorKeyPreference,colorFlowCharacterPreferences,colorAliasPreferences,colorAnchorPreferences,colorCommentPreference,colorConstantPreferences,colorScalarPreference,

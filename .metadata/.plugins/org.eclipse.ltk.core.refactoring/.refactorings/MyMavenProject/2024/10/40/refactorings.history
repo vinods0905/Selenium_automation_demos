@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;MyMavenProject/src/test/java/com/MyTests/D05ExtendReport_TestNG .java&apos; to &apos;D05ExtendReport_TestNG.java&apos;" description="Rename resource &apos;D05ExtendReport_TestNG .java&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/test/java/com/MyTests/D05ExtendReport_TestNG .java" name="D05ExtendReport_TestNG.java" stamp="1728023023646" updateReferences="true"/>
+</session>

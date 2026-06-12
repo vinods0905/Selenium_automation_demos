@@ -1,0 +1,24 @@
+package com.TestNGAssignments;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+public class OrangheHrmLogin {
+	WebDriver driver;
+
+	public OrangheHrmLogin(WebDriver driver) {
+
+		this.driver = driver;
+	}
+
+	public void adminLogin() {
+		driver.findElement(By.xpath("//input[@name=\"username\"]")).sendKeys("Admin");
+		driver.findElement(By.xpath("//input[@name=\"password\"]")).sendKeys("admin123");
+		driver.findElement(By.xpath("//button[@type=\"submit\"]")).submit();
+	}
+
+	public void openSite() {
+		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+	}
+
+}

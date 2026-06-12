@@ -1,0 +1,5 @@
+# Created at 2026-06-10T12:54:04.944
+Boot Manifest-JAR contains absolute paths in classpath 'D:\vinod_s\Courses\Automation_testing_starAgile\webdriver\Vinod_subramanian_SeleniumDemos\MyMavenProject\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

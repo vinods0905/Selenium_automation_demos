@@ -1,0 +1,16 @@
+codeStyleNormal=\#C0C0C0 | null | null | null | null | null
+eclipse.preferences.version=1
+editorBlocknameColor=\#569CD6 | null | false | false | false | false
+editorColorBoundarymaker=\#C0C0C0 | null | null | null | null | null
+editorColorComment=\#57A64A | null | false | false | false | false
+editorColorHeredoc=\#57A64A | null | false | false | false | false
+editorColorKeyword=\#569CD6 | null | false | false | false | false
+editorColorLineComment=\#57A64A | null | false | false | false | false
+editorColorNumber=\#B5CEA8 | null | false | false | false | false
+editorColorPHPDocComment=\#57A64A | null | false | false | false | false
+editorColorPhpdoc=\#57A64A | null | false | false | false | false
+editorColorString=\#D69D85 | null | false | false | false | false
+editorColorTask=\#ACC1AC | null | false | false | false | false
+editorColorVariable=\#C4C4B7 | null | false | false | false | false
+editorStmtColorBoundarymaker=\#C0C0C0 | null | null | null | null | null
+overriddenByCSS=,editorColorHeredoc,editorColorPhpdoc,codeStyleNormal,editorColorComment,editorColorTask,editorColorVariable,editorBlocknameColor,editorColorBoundarymaker,editorColorPHPDocComment,editorColorString,editorStmtColorBoundarymaker,editorColorKeyword,editorColorLineComment,editorColorNumber,

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-10-29T12:54:20 IST" name="Default suite" finished-at="2024-10-29T12:54:24 IST" duration-ms="3955">
+    <groups>
+    </groups>
+    <test started-at="2024-10-29T12:54:20 IST" name="Default test" finished-at="2024-10-29T12:54:24 IST" duration-ms="3955">
+      <class name="Assignments_API.AssignmentAPI_1">
+        <test-method signature="deleteRequest()[pri:0, instance:Assignments_API.AssignmentAPI_1@3c7f66c4]" started-at="2024-10-29T12:54:20 IST" name="deleteRequest" finished-at="2024-10-29T12:54:22 IST" duration-ms="1916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteRequest -->
+        <test-method signature="multiUserRequest()[pri:0, instance:Assignments_API.AssignmentAPI_1@3c7f66c4]" started-at="2024-10-29T12:54:22 IST" name="multiUserRequest" finished-at="2024-10-29T12:54:22 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiUserRequest -->
+        <test-method signature="post_Pojo()[pri:0, instance:Assignments_API.AssignmentAPI_1@3c7f66c4]" started-at="2024-10-29T12:54:22 IST" name="post_Pojo" finished-at="2024-10-29T12:54:23 IST" duration-ms="1170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- post_Pojo -->
+        <test-method signature="postwithHashMap()[pri:0, instance:Assignments_API.AssignmentAPI_1@3c7f66c4]" started-at="2024-10-29T12:54:23 IST" name="postwithHashMap" finished-at="2024-10-29T12:54:24 IST" duration-ms="440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postwithHashMap -->
+        <test-method signature="testOauth2Authentication()[pri:0, instance:Assignments_API.AssignmentAPI_1@3c7f66c4]" started-at="2024-10-29T12:54:24 IST" name="testOauth2Authentication" finished-at="2024-10-29T12:54:24 IST" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOauth2Authentication -->
+      </class> <!-- Assignments_API.AssignmentAPI_1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
